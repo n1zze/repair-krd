@@ -1359,18 +1359,9 @@ $(document).ready(function () {
         }
     });
 
-    let calcBannerTime = $('[calcBannerFixed_JS]').data('time') * 1000;
-    setTimeout(function () {
-        $('[calcBannerFixed_JS]').addClass('visible');
-    }, calcBannerTime);
-
     setTimeout(function () {
         $('[sideFixedLinks_JS]').addClass('visible');
     }, 3000);
-
-    $('[calcBannerFixedClose_JS]').on('click', function () {
-        $(this).closest('[calcBannerFixed_JS]').removeClass('visible');
-    });
 
     $('[sideFixedLinksClose_JS]').on('click', function () {
         $(this).toggleClass('closed');
@@ -2045,16 +2036,6 @@ $(document).ready(function () {
                 });
             });
         });
-
-        if ($('.calc-banner.md-calc-banner-small').length > 0 && $('.side-banner').length > 0) {
-            if ($('.calc-banner').length > 1) {
-                $('.calc-banner.md-calc-banner-small').remove();
-            } else {
-                $('.calc-banner.md-calc-banner-small').removeClass('md-calc-banner-small');
-                $($('.calc-banner')).insertBefore('footer');
-            };
-            $($('.side-banner')).insertBefore('footer');
-        };
 
     };
 });
