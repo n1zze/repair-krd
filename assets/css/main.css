@@ -12197,7 +12197,7 @@ border-radius: 50%;
           justify-content: center;
 }
 .services__item {
-     width: 19.2vw;
+     width: calc(33.3333333333% - 1.5625vw);
     min-height: 29vw;
     margin: 1.4583333333vw 0.78125vw;
     border-radius: 5px;
