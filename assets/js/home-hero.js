@@ -122,4 +122,41 @@
     new IntersectionObserver(([entry]) => {
         document.body.classList.toggle('home-in-view', entry.isIntersecting);
     }).observe(hero);
+
+    // Count company stats up from zero when the numbers row enters view.
+    const numbersBlock = document.querySelector('.about-company__numbers');
+    if (numbersBlock && typeof IntersectionObserver !== 'undefined' && typeof requestAnimationFrame !== 'undefined') {
+        const counters = [...numbersBlock.querySelectorAll('div > p')]
+            .map(el => ({ el, target: Number.parseInt(el.textContent.replace(/\D/g, ''), 10) }))
+            .filter(counter => Number.isFinite(counter.target));
+        const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (counters.length && !reduceMotion) {
+            const duration = 1400;
+            const stagger = 140;
+
+            const animate = () => {
+                const startedAt = performance.now();
+                const tick = now => {
+                    let done = true;
+                    counters.forEach(({ el, target }, index) => {
+                        const elapsed = now - startedAt - index * stagger;
+                        const progress = Math.max(0, Math.min(1, elapsed / duration));
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        el.textContent = String(Math.round(target * eased));
+                        if (progress < 1) done = false;
+                    });
+                    if (!done) requestAnimationFrame(tick);
+                };
+                requestAnimationFrame(tick);
+            };
+
+            const observer = new IntersectionObserver(entries => {
+                if (!entries.some(entry => entry.isIntersecting)) return;
+                observer.disconnect();
+                animate();
+            }, { threshold: 0.35 });
+            observer.observe(numbersBlock);
+        }
+    }
 })();

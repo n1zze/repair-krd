@@ -3111,6 +3111,7 @@ border-radius: var(--brad-regular);
   line-height: 1;
   letter-spacing: -0.05em;
     font-family: "Unbounded";
+  font-variant-numeric: tabular-nums;
   position: relative;
 }
 
