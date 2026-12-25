@@ -47,7 +47,7 @@ body.page { padding-top: 0; }
     margin-inline: var(--home-edge);
     border-bottom: 1px solid #ffffff47;
 }
-.home-brand img { filter: url(#home-sage); display: block; width: clamp(148px, 13vw, 208px); }
+.home-brand img { display: block; width: clamp(132px, 10.8vw, 172px); height: auto; }
 .home-bar .home-nav {
     display: flex;
     align-items: center;
