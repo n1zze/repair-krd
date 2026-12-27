@@ -1932,1188 +1932,664 @@ font-family: "Unbounded";
            <img src="uploads/2025/03/344-1.svg" alt="">
        </a>
    </div>
-</section><section class="calc-price" style="background: ">
+</section><section class="calc-price" style="background: " id="calc">
   <div class="wrapper">
-      <h2 class="calc-price__title md-main-title" onscrolldisplay_js="">Рассчитайте стоимость ремонта<br>
-за 45 секунд </h2>
-      <div class="calc-price__text"></div>
-      
-      <div class="calc-price__container" data-questions-count="13">
-	   <form action="#" method="POST" class="calc-price__quiz <br />
+      <h2 class="calc-price__title md-main-title visible">Рассчитайте стоимость ремонта<br>
+за 45 секунд</h2>
+      <div class="calc-price__text">Ответьте на 8 вопросов — покажем предварительный бюджет и подготовим смету после бесплатного замера.</div>
 
-<br />
-
-full" id="quiz" formvalidate_js="" data-thanks="/spasibo/">
-    <input type="hidden" name="action" value="quiz">
-	  <input type="hidden" name="form" value="Форма квиза">
-      <div class="quiz-progress">
-          <div class="progress-bar"></div>
-          <div class="progress-text">Расчет пройден на <span>0</span>%</div>
-      </div>
-      <div class="quiz-questions-container">
-          <!-- quizSingleAnswer_JS="1" ведет на вопрос с data-question-id="1" -->
-          <!-- data-question-step="1" нужен для вычислления прогресса, для data-question-id="1-1" или data-question-id="1-2" будет равен data-question-step="1" т.е. это номер вопроса без учета вариативности -->
-            		  
+      <div class="calc-price__container" data-questions-count="9">
+      <form action="#" method="POST" class="calc-price__quiz full" id="quiz" formvalidate_js="" data-thanks="/spasibo/">
+          <input type="hidden" name="action" value="quiz">
+          <input type="hidden" name="form" value="Квиз — расчет стоимости ремонта">
+          <input type="hidden" name="estimate" value="">
+          <input type="hidden" name="quiz_summary" value="">
+          <div class="quiz-progress">
+              <div class="progress-bar"></div>
+              <div class="progress-text">Расчет пройден на <span>0</span>%</div>
+          </div>
+          <div class="quiz-questions-container">
             <div class="quiz-question active" data-question-id="1" data-question-step="1">
                 <div class="question-title">
                     <span>Вопрос 1</span>
-                    <p>Укажите тип ремонта?</p>
+                    <p>Какой тип ремонта вам нужен?</p>
                 </div>
-				<input type="hidden" name="title_1" value="Укажите тип ремонта?">
-                <div class="answers-container md-large-img ">
-    <div class="container-flex">
+                <div class="answers-container md-large-img">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="2">
-                <input type="radio" data-next="" name="quetion_1" value="Черновой вайт бокс">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2025/03/partment_after_rough_finishin.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Черновой вайт бокс</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="2">
+                        <input type="radio" data-next="" name="repair_type" value="Косметический ремонт" data-rate="7500">
+                        <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
+                            <img src="uploads/2025/03/image_fx_-7-2.jpg" alt="">
+                        </div>
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Косметический ремонт</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="2">
-                <input type="radio" data-next="" name="quetion_1" value="Дизайнерский ремонт под ключ">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2025/03/image_fx_-5-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Дизайнерский ремонт под ключ</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="2">
+                        <input type="radio" data-next="" name="repair_type" value="Капитальный ремонт" data-rate="14000">
+                        <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
+                            <img src="uploads/2025/03/image_fx_-4-1.jpg" alt="">
+                        </div>
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Капитальный ремонт</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="2">
-                <input type="radio" data-next="" name="quetion_1" value="Другое">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/6-2-1.png" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Другое</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="2">
+                        <input type="radio" data-next="" name="repair_type" value="Дизайнерский ремонт" data-rate="21000">
+                        <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
+                            <img src="uploads/2025/03/image_fx_-5-2.jpg" alt="">
+                        </div>
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Дизайнерский ремонт</p>
                     </div>
-        		
-    </div>
-	
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="0"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="2"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="2" data-question-step="2">
+                </div>
+                    </div>
+                </div>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="0"><span>Назад</span></div>
+                    </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="2"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-question-id="2" data-question-step="2">
                 <div class="question-title">
                     <span>Вопрос 2</span>
-                    <p>Без картинок + автопереход</p>
+                    <p>Какой у вас объект?</p>
                 </div>
-				<input type="hidden" name="title_2" value="Без картинок + автопереход">
-                <div class="answers-container md-no-img-item ">
-    <div class="container-flex">
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 1 ">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="3">
+                        <input type="radio" data-next="" name="property_type" value="Квартира" data-factor="1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 1 </p>
+                        </span>
+                        <p class="answers-item__text">Квартира</p>
+                    </div>
                 </div>
-                                <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                    <img src="assets/img/general/video-icon.svg" alt="">
-                </a>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 2 ">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="3">
+                        <input type="radio" data-next="" name="property_type" value="Дом / коттедж" data-factor="1.1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 2 </p>
+                        </span>
+                        <p class="answers-item__text">Дом / коттедж</p>
+                    </div>
                 </div>
-                                <div class="answers-wrap__hint">
-                    <span>?</span>
-                    <p>Это текстовая подсказка к варианту ответа</p>
-                </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 3 ">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="3">
+                        <input type="radio" data-next="" name="property_type" value="Таунхаус" data-factor="1.07">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 3 </p>
+                        </span>
+                        <p class="answers-item__text">Таунхаус</p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 4 ">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="3">
+                        <input type="radio" data-next="" name="property_type" value="Офис / коммерческое помещение" data-factor="1.15">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 4 </p>
+                        </span>
+                        <p class="answers-item__text">Офис / коммерция</p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 5 ">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                        </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 5 </p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizsingleanswer_js="3">
-                    <input type="radio" data-next="" name="quetion_2" value="Вариант ответа 6">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                        </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа 6</p>
-                </div>
-                            </div>
-            </div>
-</div>
-
                 <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="1"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="3"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="3" data-question-step="3">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="1"><span>Назад</span></div>
+                    </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="3"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-question-id="3" data-question-step="3">
                 <div class="question-title">
                     <span>Вопрос 3</span>
-                    <p>Без картинок множественный 1</p>
+                    <p>Какая площадь помещения?</p>
                 </div>
-				<input type="hidden" name="title_3" value="Без картинок множественный 1">
-                <div class="answers-container md-no-img-item md-multiple-selection">
-    <div class="container-flex">
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="До 30 м²" data-area="25">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">До 30 м²</p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="30–50 м²" data-area="40">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">30–50 м²</p>
+                    </div>
                 </div>
-                                <div class="answers-wrap__hint">
-                    <span>?</span>
-                    <p>Это текстовая подсказка к варианту ответа</p>
-                </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="50–80 м²" data-area="65">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">50–80 м²</p>
+                    </div>
                 </div>
-                                <div class="answers-wrap__hint">
-                    <span>?</span>
-                    <p>Это текстовая подсказка к варианту ответа</p>
-                </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="80–120 м²" data-area="100">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">80–120 м²</p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="120–200 м²" data-area="160">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">120–200 м²</p>
+                    </div>
                 </div>
-                            </div>
-                    <div class="answers-wrap">
-                <div class="answers-item" quizmultipleanswer_js="">
-                    <input type="checkbox" data-next="" name="quetion_3[]" value="Вариант ответа">
-                    <span class="answers-item__icon">
-                        <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <div class="answers-wrap">
+                    <div class="answers-item" quizsingleanswer_js="4">
+                        <input type="radio" data-next="" name="area" value="Более 200 м²" data-area="250">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
                         </svg>
-                    </span>
-                    <p class="answers-item__text">Вариант ответа</p>
+                        </span>
+                        <p class="answers-item__text">Более 200 м²</p>
+                    </div>
                 </div>
-                            </div>
-            </div>
-</div>
-
+                    </div>
+                </div>
                 <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="2"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="4"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="4" data-question-step="4">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="2"><span>Назад</span></div>
+                    </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="4"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-question-id="4" data-question-step="4">
                 <div class="question-title">
                     <span>Вопрос 4</span>
-                    <p>Одиночный с картинками</p>
+                    <p>В каком состоянии помещение?</p>
                 </div>
-				<input type="hidden" name="title_4" value="Одиночный с картинками">
-                <div class="answers-container ">
-    <div class="container-flex">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="5">
+                        <input type="radio" data-next="" name="condition" value="Новостройка без отделки" data-factor="0.95">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Новостройка без отделки</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-1.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="5">
+                        <input type="radio" data-next="" name="condition" value="Вторичное жильё с ремонтом" data-factor="1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Вторичное жильё с ремонтом</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="5">
+                        <input type="radio" data-next="" name="condition" value="Нужен демонтаж старого ремонта" data-factor="1.08">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Нужен демонтаж старого ремонта</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-3.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="5">
+                        <input type="radio" data-next="" name="condition" value="Нужна перепланировка" data-factor="1.12">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Нужна перепланировка</p>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-1.jpg" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="5">
-                
-				<input type="radio" data-next="" name="quetion_4" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-2.jpg" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="3"><span>Назад</span></div>
                     </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="5"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
+                </div>
             </div>
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="3"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="5"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="5" data-question-step="5">
+
+            <div class="quiz-question" data-question-id="5" data-question-step="5">
                 <div class="question-title">
                     <span>Вопрос 5</span>
-                    <p>Множественный с картинками</p>
+                    <p>Какие работы дополнительно включить в смету?</p>
                 </div>
-				<input type="hidden" name="title_5" value="Множественный с картинками">
-                <div class="answers-container md-multiple-selection">
-    <div class="container-flex">
+                <div class="answers-container md-no-img-item md-multiple-selection">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-1.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="" data-extras-none="1">
+                        <input type="checkbox" data-next="" name="extras[]" value="Без дополнительных работ" data-add-rate="0">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Без дополнительных работ</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="">
+                        <input type="checkbox" data-next="" name="extras[]" value="Электрика и слаботочка" data-add-rate="1500">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Электрика и слаботочка</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-3.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="">
+                        <input type="checkbox" data-next="" name="extras[]" value="Сантехника и разводка труб" data-add-rate="1200">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Сантехника и разводка труб</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-1.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="">
+                        <input type="checkbox" data-next="" name="extras[]" value="Плитка и санузел" data-add-rate="1800">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Плитка и санузел</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="">
+                        <input type="checkbox" data-next="" name="extras[]" value="Столярные работы: двери, окна, плинтус" data-add-rate="800">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Столярные работы</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                
-				<input type="checkbox" data-next="" name="quetion_5[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2-3.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizmultipleanswer_js="">
+                        <input type="checkbox" data-next="" name="extras[]" value="Клининг после ремонта" data-add-rate="300">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Клининг после ремонта</p>
                     </div>
+                </div>
+                    </div>
+                </div>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="4"><span>Назад</span></div>
+                    </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="6"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Выберите хотя бы один вариант</div>
+                    </div>
+                </div>
             </div>
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="4"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="6"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="6" data-question-step="6">
+
+            <div class="quiz-question" data-question-id="6" data-question-step="6">
                 <div class="question-title">
                     <span>Вопрос 6</span>
-                    <p>Одиночный с большими картинками</p>
+                    <p>Как поступить с черновыми материалами?</p>
                 </div>
-				<input type="hidden" name="title_6" value="Одиночный с большими картинками">
-                <div class="answers-container md-large-img ">
-    <div class="container-flex">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
+                    <div class="answers-item" quizsingleanswer_js="7">
+                        <input type="radio" data-next="" name="materials" value="Закупим мы — включить в смету" data-add-rate="3500">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Закупим мы — включить в смету</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <div class="answers-wrap__hint">
-                <span>?</span>
-                <p>Подсказка</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="7">
+                        <input type="radio" data-next="" name="materials" value="Закуплю самостоятельно" data-add-rate="0">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Закуплю самостоятельно</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="7">
+                        <input type="radio" data-next="" name="materials" value="Нужна консультация" data-add-rate="0">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Нужна консультация</p>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="5"><span>Назад</span></div>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizsingleanswer_js="7">
-                <input type="radio" data-next="" name="quetion_6" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="7"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
             </div>
-                    </div>
-        		
-    </div>
-	
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="5"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="7"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="7" data-question-step="7">
+
+            <div class="quiz-question" data-question-id="7" data-question-step="7">
                 <div class="question-title">
                     <span>Вопрос 7</span>
-                    <p>Множественный с большими картинками</p>
+                    <p>Когда планируете начать ремонт?</p>
                 </div>
-				<input type="hidden" name="title_7" value="Множественный с большими картинками">
-                <div class="answers-container md-large-img md-multiple-selection">
-    <div class="container-flex">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
+                    <div class="answers-item" quizsingleanswer_js="8">
+                        <input type="radio" data-next="" name="timeline" value="В ближайшие 2 недели" data-factor="1.05">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">В ближайшие 2 недели</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <div class="answers-wrap__hint">
-                <span>?</span>
-                <p>Подсказка</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="8">
+                        <input type="radio" data-next="" name="timeline" value="В течение месяца" data-factor="1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">В течение месяца</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="8">
+                        <input type="radio" data-next="" name="timeline" value="Через 1–3 месяца" data-factor="1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Через 1–3 месяца</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="8">
+                        <input type="radio" data-next="" name="timeline" value="Пока изучаю цены" data-factor="1">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Пока изучаю цены</p>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
                     </div>
-                <div class="answers-wrap">
-            <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_7[]" value="Вариант ответа">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="" alt="">
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="6"><span>Назад</span></div>
                     </div>
-        		
-    </div>
-	
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="6"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="8"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="8" data-question-step="8">
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="8"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-question" data-question-id="8" data-question-step="8">
                 <div class="question-title">
                     <span>Вопрос 8</span>
-                    <p>С текстовыми полями и картинкой</p>
+                    <p>Нужен ли дизайн-проект?</p>
                 </div>
-				<input type="hidden" name="title_8" value="С текстовыми полями и картинкой">
-                <div class="answers-container md-answers-with-image">
-	
-    <div class="answers-content">
-                <div class="input-wrap">
-			
-            <p>Поле ввода 1</p>
-            <label>
-                <input type="text" class="input-wrap__input" name="question_8-1" placeholder="Например: 100" data-quiz-input="">
-                <span>см</span>
-            </label>
-        </div>
-                <div class="input-wrap">
-			
-            <p>Поле ввода 2</p>
-            <label>
-                <input type="text" class="input-wrap__input" name="question_8-2" placeholder="Например: 300" data-quiz-input="">
-                <span>см</span>
-            </label>
-        </div>
-                <div class="input-wrap">
-			
-            <p>Поле ввода 3</p>
-            <label>
-                <input type="text" class="input-wrap__input" name="question_8-3" placeholder="Например: 400" data-quiz-input="">
-                <span>см</span>
-            </label>
-        </div>
-        		<input type="hidden" name="question-inputs__8" value="3">
-				
-        <div class="answer-skip" data-question-skip="">
-            <input type="checkbox" name="question_8-skip" value="Вопрос 8 пропущен">
-            <span>
-            <img src="assets/img/general/check-icon.svg" alt="">
-        </span>
-            <p>Пропустить вопрос</p>
-        </div>
-					
-    </div>
-	    <div class="img-container">
-        <img src="uploads/2023/02/32-1.png" alt="">
-    </div>
-	</div>
-                    <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="7"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="9"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="9" data-question-step="9">
-                <div class="question-title">
-                    <span>Вопрос 9</span>
-                    <p>С файлом и картинкой</p>
-                </div>
-				<input type="hidden" name="title_9" value="С файлом и картинкой">
-                <div class="answers-container md-answers-with-image">
-    <div class="answers-content">
-        <div class="input-wrap md-file-input">
-           <!-- <p>Поле ввода 3</p>-->
-            <label data-text="Выберите файл">
-                <input type="file" name="file_9" data-quiz-file-input="">
-                <div>
-                    <p>Выберите файл</p>
-                    <span>
-                    <svg width="22" height="23" viewbox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20.5408 3.48263C19.5941 2.48277 18.3407 1.93355 17.0073 1.93355C15.6739 1.93355 14.4139 2.48277 13.4738 3.48263L5.58688 11.8054C4.42017 13.0377 4.42017 15.0515 5.58688 16.2837C6.75359 17.5159 8.66033 17.5159 9.82704 16.2837L15.0206 10.7985C15.4139 10.3831 15.4139 9.71417 15.0206 9.30578C14.6272 8.89034 13.9939 8.89034 13.6072 9.30578L8.42032 14.7839C8.03364 15.1993 7.39361 15.1923 7.00693 14.7839C6.62025 14.3755 6.62025 13.6995 7.00693 13.2912L14.8806 4.97539C15.4473 4.37688 16.2006 4.04594 17.0006 4.04594C17.8007 4.04594 18.554 4.37688 19.1207 4.97539C20.2874 6.20761 20.2874 8.22142 19.1207 9.45365L10.5337 18.5299C8.58699 20.5859 5.41354 20.5859 3.46013 18.5299C2.51343 17.53 1.99341 16.2062 1.99341 14.798C1.99341 13.3897 2.51343 12.0589 3.46013 11.0661L12.0538 1.98988C12.4471 1.57444 12.4471 0.905519 12.0538 0.497124C11.6604 0.0816878 11.0271 0.0816878 10.6404 0.497124L2.05341 9.56631C0.726694 10.9675 0 12.8194 0 14.798C0 16.7766 0.726694 18.6285 2.05341 20.0226C3.42013 21.4661 5.21353 22.1843 7.00026 22.1843C8.79367 22.1843 10.5871 21.4661 11.9471 20.0226L20.5341 10.9534C22.4875 8.89034 22.4875 5.54573 20.5408 3.48263Z" fill="#6C6C6C"></path>
-                    </svg>
-                </span>
-                </div>
-            </label>
-        </div>
-        <div class="answer-skip" data-question-skip="">
-            <input type="checkbox" name="question_8-skip" value="Вопрос 9 пропущен">
-            <span>
-            <img src="assets/img/general/check-icon.svg" alt="">
-        </span>
-            <p>Пропустить вопрос</p>
-        </div>
-    </div>
-	    <div class="img-container">
-        <img src="uploads/2022/11/quiz-3.jpg" alt="">
-    </div>
-	</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="8"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="10"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="10" data-question-step="10">
-                <div class="question-title">
-                    <span>Вопрос 10</span>
-                    <p>Одиночный с дополнительной информацией</p>
-                </div>
-				<input type="hidden" name="title_10" value="Одиночный с дополнительной информацией">
-                <div class="answers-container md-large-img">
-    <div class="container-flex">
+                <div class="answers-container md-no-img-item">
+                    <div class="container-flex">
                 <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="11">
-                <input type="radio" data-next="" name="quetion_10" value="Название 4">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <div class="answers-item__bottom">
-                    <p>Название 4</p>
-                                        <ul>
-                                                <li>
-                            <span>Стоимость на сайте</span>
-                            <p>10 000 р</p>
-                        </li>
-                                            </ul>
-                                    </div>
-            </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
+                    <div class="answers-item" quizsingleanswer_js="9">
+                        <input type="radio" data-next="" name="design" value="Нужен дизайн-проект" data-add-rate="1500">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Нужен дизайн-проект</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="11">
-                <input type="radio" data-next="" name="quetion_10" value="Название 3">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
-                </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <div class="answers-item__bottom">
-                    <p>Название 3</p>
-                                        <ul>
-                                                <li>
-                            <span>Стоимость на сайте</span>
-                            <p>10 000 р</p>
-                        </li>
-                                            </ul>
-                                    </div>
-            </div>
-                        <div class="answers-wrap__hint">
-                <span>?</span>
-                <p>Подсказка</p>
-            </div>
+                    <div class="answers-item" quizsingleanswer_js="9">
+                        <input type="radio" data-next="" name="design" value="Есть готовый проект" data-add-rate="0">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Есть готовый проект</p>
                     </div>
+                </div>
                 <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="11">
-                <input type="radio" data-next="" name="quetion_10" value="Название 2">
-                <div class="answers-item__img" style="background-image: url('assets/img/content/quiz-bg.jpg');">
-                    <img src="uploads/2022/11/quiz-2.jpg" alt="">
+                    <div class="answers-item" quizsingleanswer_js="9">
+                        <input type="radio" data-next="" name="design" value="Не нужен" data-add-rate="0">
+                        <span class="answers-item__icon">
+                            <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
+                        </svg>
+                        </span>
+                        <p class="answers-item__text">Не нужен</p>
+                    </div>
                 </div>
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <div class="answers-item__bottom">
-                    <p>Название 2</p>
-                                        <ul>
-                                                <li>
-                            <span>Стоимость на сайте</span>
-                            <p>10 000 р</p>
-                        </li>
-                                            </ul>
-                                    </div>
-            </div>
                     </div>
-            </div>
-</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="9"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="11"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="11" data-question-step="11">
-                <div class="question-title">
-                    <span>Вопрос 11</span>
-                    <p>Одиночный с картинкой</p>
                 </div>
-				<input type="hidden" name="title_11" value="Одиночный с картинкой">
-                <div class="answers-container md-answers-with-image md-no-img-item ">
-    <div class="answers-content">
-            <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="12">
-                <input type="radio" data-next="" name="quetion_11" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
+                <div class="question-control">
+                    <div class="btn-wrap">
+                        <div class="question-control__btn prev-btn" data-target-question="7"><span>Назад</span></div>
                     </div>
-            <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="12">
-                <input type="radio" data-next="" name="quetion_11" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <div class="answers-wrap__hint">
-                <span>?</span>
-                <p>Подсказка</p>
-            </div>
+                    <div class="btn-wrap active">
+                        <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="9"><span>Далее</span></div>
+                        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
                     </div>
-            <div class="answers-wrap">
-             <div class="answers-item" quizsingleanswer_js="12">
-                <input type="radio" data-next="" name="quetion_11" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                    </div>
-        
-    </div>
-	    <div class="img-container">
-        <img src="uploads/2022/11/quiz-3.jpg" alt="">
-    </div>
-	</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="10"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="12"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  
-            <div class="quiz-question " data-question-id="12" data-question-step="12">
-                <div class="question-title">
-                    <span>Вопрос 12</span>
-                    <p>Множественный с картинкой</p>
                 </div>
-				<input type="hidden" name="title_12" value="Множественный с картинкой">
-                <div class="answers-container md-answers-with-image md-no-img-item md-multiple-selection">
-    <div class="answers-content">
-            <div class="answers-wrap">
-             <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_12[]" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
             </div>
-                        <a href="https://youtu.be/GOCk0cxtnHs" data-fancybox="" class="answers-wrap__video">
-                <img src="assets/img/general/video-icon.svg" alt="">
-            </a>
-                    </div>
-            <div class="answers-wrap">
-             <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_12[]" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                        <div class="answers-wrap__hint">
-                <span>?</span>
-                <p>Подсказка</p>
-            </div>
-                    </div>
-            <div class="answers-wrap">
-             <div class="answers-item" quizmultipleanswer_js="">
-                <input type="checkbox" data-next="" name="quetion_12[]" value="Вариант ответа">
-                <span class="answers-item__icon">
-                    <svg width="12" height="9" viewbox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M11.7861 1.24419L10.7287 0.209302C10.5861 0.0697674 10.4079 0 10.2059 0C10.004 0 9.82574 0.0697674 9.68317 0.209302L4.59802 5.18605L2.32871 2.95349C2.18614 2.81395 2.00792 2.74419 1.80594 2.74419C1.60396 2.74419 1.42574 2.81395 1.28317 2.95349L0.225743 3.98837C0.0712871 4.12791 0 4.30233 0 4.5C0 4.69767 0.0712871 4.87209 0.213861 5.01163L3.01782 7.75581L4.07525 8.7907C4.21782 8.93023 4.39604 9 4.59802 9C4.8 9 4.97822 8.93023 5.12079 8.7907L6.17822 7.75581L11.7861 2.26744C11.9287 2.12791 12 1.95349 12 1.75581C12 1.55814 11.9287 1.38372 11.7861 1.24419Z" fill="white"></path>
-                    </svg>
-                </span>
-                <p class="answers-item__text">Вариант ответа</p>
-            </div>
-                    </div>
-        
-    </div>
-	    <div class="img-container">
-        <img src="uploads/2022/11/quiz-3.jpg" alt="">
-    </div>
-	</div>                <div class="question-control">
-    <div class="btn-wrap">
-        <div class="question-control__btn prev-btn" data-target-question="11"><span>Назад</span>
-        </div>
-    </div>
-    <div class="btn-wrap active">
-                <div class="question-control__btn next-btn md-main-color-btn disabled" data-target-question="13"><span>Далее</span>
-        </div>
-        <div class="btn-wrap__hint">Чтобы продолжить ответьте на вопрос выше</div>
-    </div>
-</div>            </div>
-            		  <input type="hidden" name="total" value="12">
 
-           
-          <!-- Финал -->
-          <div class="quiz-question" data-question-id="13" data-question-step="13">
-              <div class="quiz-final">
-                  <div class="quiz-final__content">
-                      <div class="quiz-final__text">Расчет готов</div>
-                      <div class="quiz-final__title">Где вам удобней получить расчет стоимости?</div>
-                      <div class="quiz-final__form  md-standart-form" quizsocialcontainer_js="">
-                          <div class="form-top">
-                                                                    <label class="form-top__item active" quizsocialselect_js="">
-                                            <input type="radio" name="social" value="WhatsApp" checked="checked">
-                                                <span class="WhatsApp">
-                                                    <img src="assets/img/general/whats-app.svg" alt="">
-                                                </span>
-                                            <p>WhatsApp</p>
-                                        </label>
-                                                                                                                    <label class="form-top__item" quizsocialselect_js="">
-                                            <input type="radio" name="social" value="Viber">
-                                                <span class="viber">
-                                                    <img src="assets/img/general/viber.svg" alt="">
-                                                </span>
-                                            <p>Viber</p>
-                                        </label>
-                                                                                                                    <label class="form-top__item" quizsocialselect_js="">
-                                            <input type="radio" name="social" value="Telegram">
-                                                <span class="telegram">
-                                                    <img src="assets/img/general/telegram.svg" alt="">
-                                                </span>
-                                            <p>Telegram</p>
-                                        </label>
-                                                                                                                    <label class="form-top__item" quizsocialselect_js="" quizsocialemailselect_js="">
-                                            <input type="radio" name="social" value="E-mail">
-                                                <span>
-                                                    <img src="assets/img/general/%40.svg" alt="">
-                                                </span>
-                                            <p>E-mail</p>
-                                        </label>
-							                                                                      
-                          </div>
-                          <div class="form-container">
-							                                	<input type="text" name="name" class="form-input" placeholder="Ваше имя" required="">
-							  							                                  <input type="text" name="phone" class="form-input" placeholder="Ваш номер WhatsApp" phonemask_js="" required="" quizsocialinput_js="">
-                              <input type="email" name="email" class="form-input hidden" placeholder="Ваш e-mail" quizsocialemailinput_js="">
-                              <button class="form-btn md-main-color-btn" agreementcontrolbtn_js="">
-                                  <span>Получить расчет</span>
-                              </button>
-                          </div>
-                          <div class="form-checkbox">
-                              <div agreementcontrol_js="" class="checked">
-                                  <input type="checkbox" name="agreement" agreementcontrolcheckbox_js="" checked="">
-                                  <img src="assets/img/general/check-icon.svg" alt="">
-                              </div>
-                              <p>
-                                  Cогласен с условиями <span popupopen="politika-popup">политики
-                                  конфиденциальности данных</span>
-                              </p>
-                          </div>
-						                        </div>
+            <div class="quiz-question" data-question-id="9" data-question-step="9">
+                <div class="quiz-final">
+                    <div class="quiz-final__content">
+                        <div class="quiz-final__text">Расчет готов</div>
+                        <div class="quiz-result">
+                            <div class="quiz-result__label">Предварительная стоимость ремонта</div>
+                            <div class="quiz-result__price" data-quiz-price>—</div>
+                            <div class="quiz-result__rate" data-quiz-rate></div>
+                            <ul class="quiz-result__details" data-quiz-details></ul>
+                            <p class="quiz-result__note">Расчет ориентировочный. Точная смета — после бесплатного замера и уточнения деталей.</p>
+                            <button type="button" class="quiz-result__edit" data-quiz-edit>Изменить ответы</button>
+                        </div>
+                        <div class="quiz-final__title">Где вам удобнее получить точную смету?</div>
+                        <div class="quiz-final__form md-standart-form" quizsocialcontainer_js="">
+                            <div class="form-top">
+                                <label class="form-top__item active" quizsocialselect_js="">
+                                    <input type="radio" name="social" value="WhatsApp" checked="checked">
+                                    <span class="WhatsApp">
+                                        <img src="assets/img/general/whats-app.svg" alt="">
+                                    </span>
+                                    <p>WhatsApp</p>
+                                </label>
+                                <label class="form-top__item" quizsocialselect_js="">
+                                    <input type="radio" name="social" value="Telegram">
+                                    <span class="telegram">
+                                        <img src="assets/img/general/telegram.svg" alt="">
+                                    </span>
+                                    <p>Telegram</p>
+                                </label>
+                                <label class="form-top__item" quizsocialselect_js="" quizsocialemailselect_js="">
+                                    <input type="radio" name="social" value="E-mail">
+                                    <span>
+                                        <img src="assets/img/general/%40.svg" alt="">
+                                    </span>
+                                    <p>E-mail</p>
+                                </label>
+                            </div>
+                            <div class="form-container">
+                                <input type="text" name="name" class="form-input" placeholder="Ваше имя" required="">
+                                <input type="text" name="phone" class="form-input" placeholder="Ваш номер телефона" phonemask_js="" required="" quizsocialinput_js="">
+                                <input type="email" name="email" class="form-input hidden" placeholder="Ваш e-mail" quizsocialemailinput_js="">
+                                <button class="form-btn md-main-color-btn" agreementcontrolbtn_js="">
+                                    <span>Получить расчет</span>
+                                </button>
+                            </div>
+                            <div class="form-checkbox">
+                                <div agreementcontrol_js="" class="checked">
+                                    <input type="checkbox" name="agreement" agreementcontrolcheckbox_js="" checked="">
+                                    <img src="assets/img/general/check-icon.svg" alt="">
+                                </div>
+                                <p>
+                                    Согласен с условиями <span popupopen="politika-popup">политики
+                                    конфиденциальности данных</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+      </form>
+      <aside class="calc-price__info" style="background-image: url('assets/img/content/info-bg.jpg');">
+          <div class="info-status md-always-green">Онлайн</div>
+          <div class="info-person">
+              <div class="info-person__img">
+                  <img src="uploads/2025/03/master-evgeniy.jpg" alt="Евгений — руководитель компании">
+              </div>
+              <div class="info-person__name"><span>Евгений<br>
+Руководитель компании</span></div>
+          </div>
+          <div class="info-text">
+              <p data-question-hint="1" class="active"><b>Шаг 1 из 8.</b> Выберите тип ремонта — от него зависит базовая ставка за м².</p>
+              <p data-question-hint="2"><b>Шаг 2 из 8.</b> Тип объекта влияет на коэффициент сложности работ.</p>
+              <p data-question-hint="3"><b>Шаг 3 из 8.</b> Укажите площадь — расчет пойдет по среднему значению диапазона.</p>
+              <p data-question-hint="4"><b>Шаг 4 из 8.</b> Состояние помещения определяет объем демонтажа и подготовки.</p>
+              <p data-question-hint="5"><b>Шаг 5 из 8.</b> Отметьте дополнительные работы или выберите «Без дополнительных работ».</p>
+              <p data-question-hint="6"><b>Шаг 6 из 8.</b> Материалы можно включить в смету или закупить самостоятельно.</p>
+              <p data-question-hint="7"><b>Шаг 7 из 8.</b> Срочный старт учитывается с повышающим коэффициентом.</p>
+              <p data-question-hint="8"><b>Шаг 8 из 8.</b> Дизайн-проект добавит стоимость, если его еще нет.</p>
+          </div>
+          <div class="info-bottom">
+              <div class="info-bottom__text">В конце получите:</div>
+              <div class="info-bottom__container">
+                  <div class="info-bottom__item">
+                      <div class="item-img">
+                          <img src="uploads/2023/02/quiz-end-1-1.png" alt="">
+                      </div>
+                      <div class="item-text">Расчет стоимости</div>
+                      <div class="item-icon">
+                          <img src="assets/img/general/locker.svg" alt="">
+                      </div>
                   </div>
-              
+                  <div class="info-bottom__item">
+                      <div class="item-img">
+                          <img src="uploads/2023/02/quiz-end-2.png" alt="">
+                      </div>
+                      <div class="item-text">Рекомендации по ремонту</div>
+                      <div class="item-icon">
+                          <img src="assets/img/general/locker.svg" alt="">
+                      </div>
+                  </div>
               </div>
           </div>
+      </aside>
+      <div class="calc-price__preloader">
+          <div class="circle"></div>
+          <p>Обработка данных</p>
       </div>
-  </form>
-    <aside class="calc-price__info" style="background-image: url('assets/img/content/info-bg.jpg');">
-        
-                <div class="info-status md-always-green">Онлайн</div>
-                <div class="info-person">
-          <div class="info-person__img">
-              <img src="uploads/2022/11/employee-3-e1741702462785.png" alt="">
-          </div>
-          <div class="info-person__name"><span>Антон Кныш<br>
-Старший мастер</span></div>
       </div>
-      <div class="info-text">
-                  <p data-question-hint="1" class="active"><b>Отвечайте на вопросы и получите</b> расчет стоимости ремонта по вашим параметрам</p>
-                  <p data-question-hint="2"><b>Отвечайте на вопросы и получите</b> расчет стоимости штор по вашим параметрам</p>
-                  <p data-question-hint="3">Подсказка 2</p>
-                  <p data-question-hint="4">Подсказка 3</p>
-                  <p data-question-hint="5">Подсказка 4</p>
-                  <p data-question-hint="6">Подсказка 5</p>
-                  <p data-question-hint="7">Подсказка 6</p>
-                  <p data-question-hint="8">Подсказка 7</p>
-                  <p data-question-hint="9">Подсказка 8</p>
-                  <p data-question-hint="10">Подсказка 9</p>
-                  <p data-question-hint="11">Подсказка 10</p>
-                  <p data-question-hint="12">Подсказка 11</p>
-              </div>
-	        <div class="info-bottom">
-          <div class="info-bottom__text">В конце получите:</div>
-          <div class="info-bottom__container">
-                                <div class="info-bottom__item">
-                    <div class="item-img">
-                        <img src="uploads/2023/02/quiz-end-1-1.png" alt="">
-                    </div>
-                    <div class="item-text">Расчет стоимости</div>
-                    <div class="item-icon">
-                        <img src="assets/img/general/locker.svg" alt="">
-                    </div>
-                </div>
-                                <div class="info-bottom__item">
-                    <div class="item-img">
-                        <img src="uploads/2023/02/quiz-end-2.png" alt="">
-                    </div>
-                    <div class="item-text">Рекомендации по ремонту</div>
-                    <div class="item-icon">
-                        <img src="assets/img/general/locker.svg" alt="">
-                    </div>
-                </div>
-                                
-          </div>
-      </div>
-	    </aside>
-    <div class="calc-price__preloader">
-      <div class="circle"></div>
-      <p>Обработка данных</p>
-  </div>
-</div>
-      
   </div>
 </section><section class="services" loadmorecontainer_js="" style="background: " id="usslugi">
     <div class="wrapper">
@@ -4903,6 +4379,7 @@ WhatsApp</span>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/script.js"></script>
 <script src="assets/js/forms.js"></script>
+<script src="assets/js/quiz-calc.js"></script>
 <!-- 		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js" integrity="sha512-pHVGpX7F/27yZ0ISY+VVjyULApbDlD0/X0rgGbTqCE7WFW5MezNTWG/dnhtbBuICzsd0WQPgpE4REBLv+UqChw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
 		<script src="ajax/libs/jquery.maskedinput/1.4.1/jquery.maskedinput.min.js" integrity="sha512-d4KkQohk+HswGs6A1d6Gak6Bb9rMWtxjOa0IiY49Q3TeFd5xAzjWXDCBW9RS7m86FQ4RzM2BdHmdJnnKRYknxw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <script>

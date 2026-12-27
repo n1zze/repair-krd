@@ -49,7 +49,18 @@
         social: 'Связь с менеджером',
         order: 'Заказ',
         resume_file: 'Резюме',
-        file_9: 'Файл'
+        file_9: 'Файл',
+        repair_type: 'Тип ремонта',
+        property_type: 'Тип объекта',
+        area: 'Площадь',
+        condition: 'Состояние помещения',
+        'extras[]': 'Дополнительные работы',
+        extras: 'Дополнительные работы',
+        materials: 'Материалы',
+        timeline: 'Срок начала работ',
+        design: 'Дизайн-проект',
+        estimate: 'Предварительная стоимость',
+        quiz_summary: 'Ответы квиза'
     };
 
     var SKIP_FIELDS = {
@@ -58,7 +69,8 @@
         form: true,
         url: true,
         total: true,
-        'question-inputs__8': true
+        'question-inputs__8': true,
+        quiz_summary: true
     };
 
     function endpointFor($form) {

@@ -1308,11 +1308,11 @@ $(document).ready(function () {
 
         if ($this.hasClass('checked')) {
             $this.removeClass('checked');
-            $input.removeAttr('checked');
+            $input.prop('checked', false);
             $btn.addClass('disabled');
         } else {
             $this.addClass('checked');
-            $input.attr('checked', '');
+            $input.prop('checked', true);
             $btn.removeClass('disabled');
         }
     });
@@ -1430,8 +1430,8 @@ $(document).ready(function () {
             $target = $element.attr('data-target-question'),
             $container = $element.closest('[data-questions-count]'),
             $count = parseInt($container.attr('data-questions-count'));
-            $step = parseInt($container.find('[data-question-id="' + $target + '"').attr('data-question-step')),
-            $next_tab = $container.find('[data-question-id="' + $target + '"');
+            $step = parseInt($container.find('[data-question-id="' + $target + '"]').attr('data-question-step')),
+            $next_tab = $container.find('[data-question-id="' + $target + '"]');
 
         if ($step < $count) {
             setTimeout(function () {
@@ -1461,8 +1461,8 @@ $(document).ready(function () {
                     $current_container.find('.checked').each(function(){
                         $(this).removeClass('checked');
                     });
-                    $current_container.find('[checked]').each(function(){
-                        $(this).removeAttr('checked');
+                    $current_container.find('input[type="checkbox"], input[type="radio"]').each(function(){
+                        $(this).prop('checked', false);
                     });
 
                     $current_container.find('input[type="text"]').each(function(){
@@ -1479,7 +1479,7 @@ $(document).ready(function () {
                     });
 
                     $current_container.find('[data-question-skip]').removeClass('checked');
-                    $current_container.find('[data-question-skip] input').removeAttr('checked');
+                    $current_container.find('[data-question-skip] input').prop('checked', false);
 
                     $current_container.find('[data-target-question].next-btn').parent().addClass('active');
                     $current_container.find('[data-target-question].next-btn').addClass('disabled');
@@ -1521,9 +1521,9 @@ $(document).ready(function () {
                 $container.find('.calc-price__preloader').removeClass('active');
 
                 $container.find('[data-question-hint].active').removeClass('active');
-                $container.find('[data-question-hint="' + $target + '"').addClass('active');
+                $container.find('[data-question-hint="' + $target + '"]').addClass('active');
                 $container.find('[data-question-id].active').removeClass('active');
-                $container.find('[data-question-id="' + $target + '"').addClass('active');
+                $container.find('[data-question-id="' + $target + '"]').addClass('active');
 
                 var progress = 100;
 
@@ -1532,7 +1532,7 @@ $(document).ready(function () {
                 $container.find('.progress-bar').addClass('md-100-width');
                 $container.find('.progress-bar').css('width', progress + '%');
                 $container.find('.progress-text span').html(progress);
-            }, 2500);
+            }, 1100);
         }
     });
 
@@ -1542,20 +1542,20 @@ $(document).ready(function () {
 
         if($element.hasClass('disabled')) {
             if ($element.hasClass('checked')) {
-                $element.find('input').removeAttr('checked');
+                $element.find('input').prop('checked', false);
                 $element.removeClass('checked');
             } else {
-                $element.find('input').attr('checked', 'checked');
+                $element.find('input').prop('checked', true);
                 $element.addClass('checked');
             }
         } else if ($element.hasClass('checked')) {
-            $element.find('input').removeAttr('checked');
+            $element.find('input').prop('checked', false);
             $element.removeClass('checked');
     
             $container.find('[data-target-question].next-btn').parent().addClass('active');
             $container.find('[data-target-question].next-btn').addClass('disabled');
         } else {
-            $element.find('input').attr('checked', 'checked');
+            $element.find('input').prop('checked', true);
             $element.addClass('checked');
 
             $container.find('[data-target-question].disabled').parent().removeClass('active');
@@ -1567,7 +1567,7 @@ $(document).ready(function () {
         var $element = $(this),
             $container = $element.closest('[data-question-id]');
 
-        $container.find('[data-question-skip] input').removeAttr('checked');
+        $container.find('[data-question-skip] input').prop('checked', false);
         $container.find('[data-question-skip]').removeClass('checked');
 
         var count = 0;
@@ -1605,11 +1605,11 @@ $(document).ready(function () {
 			
 		}
 
-        $container.find('input').removeAttr('checked');
+        $container.find('input[type="radio"], input[type="checkbox"]').prop('checked', false);
         $container.find('[quizSingleAnswer_JS].checked').removeClass('checked');
 
         $element.addClass('checked');
-        $element.find('input').attr('checked', 'checked');
+        $element.find('input').prop('checked', true);
 
         $container.find('[data-target-question].disabled').parent().removeClass('active');
         $container.find('[data-target-question].disabled').removeClass('disabled');
@@ -1626,10 +1626,10 @@ $(document).ready(function () {
 
         if ($element.hasClass('checked')) {
             $element.removeClass('checked');
-            $element.find('input').removeAttr('checked');
+            $element.find('input').prop('checked', false);
         } else {
             $element.addClass('checked');
-            $element.find('input').attr('checked', 'checked');
+            $element.find('input').prop('checked', true);
         }
 
         $container.find('[data-target-question].disabled').parent().removeClass('active');
@@ -1666,7 +1666,7 @@ $(document).ready(function () {
             $label = $element.closest('label'),
             $container = $element.closest('[data-question-id]');
 
-        $container.find('[data-question-skip] input').removeAttr('checked');
+        $container.find('[data-question-skip] input').prop('checked', false);
         $container.find('[data-question-skip]').removeClass('checked');
 
         if (typeof e.target.files[0] == 'undefined') {
