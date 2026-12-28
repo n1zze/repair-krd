@@ -8074,6 +8074,19 @@ border-radius: 50%;
 .header.md-white-header .header__contacts a:hover {
   color: var(--main-color);
 }
+.header.md-dark-header {
+  background-color: #1c1c1c;
+  margin-bottom: 3.0729166667vw;
+}
+.header.md-dark-header .nav-wrap {
+  border-radius: 0px;
+  border-top: 0.6px solid #ffffff57;
+}
+.header.md-dark-header .header__logo a img {
+  -webkit-filter: none;
+          filter: none;
+  opacity: 1;
+}
 .header__btn {
   display: none;
 }
