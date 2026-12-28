@@ -7630,6 +7630,7 @@ border-radius: 50%;
 }
 .get-consultation.md-style-2 {
   margin-bottom: 4.6875vw;
+  background-position: center top !important;
 }
 .get-consultation.md-style-2 .get-consultation__container {
   padding: 7.5416666667vw 4.84375vw 3.5416666667vw 0vw;
@@ -13931,6 +13932,11 @@ border-radius: var(--brad-regular);
     opacity: 1;
     pointer-events: all;
   }
+  .header.open .header__logo a img {
+    -webkit-filter: brightness(0);
+            filter: brightness(0);
+    opacity: 0.86;
+  }
   .header.open .header__logo p,
 .header.open .header__contacts a,
 .header.open .header__contacts p {
@@ -16163,7 +16169,7 @@ border-radius: var(--brad-regular);
   }
   .get-consultation.md-style-2 {
     margin-bottom: 9.375vw;
-	          background-position: left center !important;
+	          background-position: center center !important;
   }
   .get-consultation.md-style-2 .get-consultation__container {
     padding: 1.8125vw;
